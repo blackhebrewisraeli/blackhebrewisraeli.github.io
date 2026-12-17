@@ -101,6 +101,8 @@
     .product-links a:first-child{color:var(--accent-bright)}
     .product-links a:hover{color:#fff}
     .product-links svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .product-status{display:inline-flex;align-items:center;gap:6px;color:var(--subtle);font:500 9px var(--mono)}
+    .product-status::before{content:"";width:6px;height:6px;border-radius:50%;background:#496ac8;box-shadow:0 0 0 3px rgba(73,106,200,.14)}
     .bring{grid-column:span 5;padding:25px;min-height:320px}
     .bring-list{display:grid;gap:9px;margin:0;padding:0;list-style:none}
     .bring-item{padding:13px 14px;border:1px solid rgba(var(--neutral-rgb),.12);border-radius:13px;background:rgba(15,18,12,.42)}
@@ -227,7 +229,7 @@
         <div class="card-head"><span class="head-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 17l9 5 9-5"/></svg></span><div><p class="card-kicker">Ideas made tangible</p><h2 id="products-title">Full-Stack &amp; Products</h2></div></div>
         <div class="product-grid">
           <article class="product-card"><div class="product-meta"><span class="product-icon" aria-hidden="true"><img src="assets/sprachschule-logo.svg" alt="" width="32" height="32"></span>EdTech · PWA</div><h3>Sprachschule-app</h3><p class="product-desc">An offline-first German-learning app with vocabulary practice, spaced repetition, guided drills, and an AI tutor.</p><div class="product-links"><a href="https://www.sprachschule-app.com/" target="_blank" rel="noopener noreferrer">Live demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7M21 3l-10 10"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a><a href="https://github.com/blackhebrewisraeli/Sprachschule-app" target="_blank" rel="noopener noreferrer">Source repo ↗</a></div></article>
-          <article class="product-card"><div class="product-meta"><span class="product-icon" aria-hidden="true"><img src="assets/popup-logo.svg" alt="" width="32" height="32"></span>Quant · Market Scanner</div><h3>Popup</h3><p class="product-desc">An explainable market scanner that scores and ranks assets by RSI, MACD, and ATR, with backtesting and paper trading.</p><div class="product-links"><a href="https://popup-signals.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7M21 3l-10 10"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a><a href="https://github.com/blackhebrewisraeli/Popup" target="_blank" rel="noopener noreferrer">Source repo ↗</a></div></article>
+          <article class="product-card"><div class="product-meta"><span class="product-icon" aria-hidden="true"><img src="assets/popup-logo.svg" alt="" width="32" height="32"></span>FinTech · Private workspace</div><h3>Popup</h3><p class="product-desc">A private Binance Spot research workspace for reviewing dated candidates, inspecting model evidence and charts, and recording manual trade decisions.</p><div class="product-links"><a href="https://popup-signals.vercel.app/" target="_blank" rel="noopener noreferrer">Open workspace <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7M21 3l-10 10"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a><span class="product-status">Private repository</span></div></article>
         </div>
       </section>
       <section class="card bring" aria-labelledby="bring-title">
